@@ -1,0 +1,10 @@
+networkx
+numpy
+scipy
+matplotlib
+scikit-learn
+requests
+tqdm
+py7zr
+trimesh
+plotly
